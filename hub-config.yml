@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/AmadeusITGroup/prompt-registry/refs/heads/main/schemas/hub-config.schema.json
 version: 1.0.0
 metadata:
-  name: Awesome Copilot Hub
-  description: A list of agentic primitives curated by Awesome Copilot Community
-  maintainer: Waldek Herka
+  name: Community Hub
+  description: A list of agentic primitives curated by the Community
+  maintainer: AI Primitives Hub Community
   updatedAt: "2026-10-21T00:00:00.000Z"
 sources:
   - id: community-collections
@@ -11,19 +11,19 @@ sources:
     type: github
     url: https://github.com/AmadeusITGroup/community-collections
     enabled: true
-    priority: 10
+    priority: 5
     metadata:
       description: Official Amadeus Community sources for open source collections
       homepage: https://github.com/AmadeusITGroup/community-collections
-  - id: gsf-reference-implementations
+  - id: green-code-ai-primitives
     name: Green Software Foundation Reference Implementations
     type: github
-    url: https://github.com/wherka-ama/reference-implementations
+    url: https://github.com/AmadeusITGroup/green-code-ai-primitives
     enabled: true
     priority: 10
     metadata:
       description: Green Software Foundation reference implementations, SCI for AI specifications, and sustainable coding primitives
-      homepage: https://github.com/wherka-ama/reference-implementations
+      homepage: https://github.com/AmadeusITGroup/green-code-ai-primitives
   - id: awesome-copilot-skills-official
     name: Awesome Copilot Skills (Official)
     type: skills
@@ -317,18 +317,10 @@ profiles:
     icon: "🌱"
     path: ["Domains"]
     bundles:
-      - id: wherka-ama-reference-implementations-green-code
+      - id: AmadeusITGroup-green-code-ai-primitives-green-code
         version: latest
-        source: gsf-reference-implementations
+        source: green-code-ai-primitives
         required: true
-      - id: wherka-ama-reference-implementations-sci-for-ai
-        version: latest
-        source: gsf-reference-implementations
-        required: true
-      - id: wherka-ama-reference-implementations-gsf-complete
-        version: latest
-        source: gsf-reference-implementations
-        required: false
 
   # Languages
   - id: javascript-developer
